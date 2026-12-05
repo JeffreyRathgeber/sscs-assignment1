@@ -7,7 +7,7 @@ import requests
 from conftest import FakeResponse
 from jsonschema import validate
 
-import main
+from jr5349_rekor_monitor import main
 
 CHECKPOINT_SCHEMA = {
     "type": "object",
