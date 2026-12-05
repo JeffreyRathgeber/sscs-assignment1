@@ -4,7 +4,7 @@ import hashlib
 import merkle_ref as ref
 import pytest
 
-from merkle_proof import (
+from jr5349_rekor_monitor.merkle_proof import (
     DefaultHasher,
     Hasher,
     RootMismatchError,

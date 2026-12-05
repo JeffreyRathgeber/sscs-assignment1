@@ -1,5 +1,5 @@
 [project]
-name = "sscs-assignment1"
+name = "jr5349-rekor-monitor"
 version = "0.1.0"
 description = "Rekor transparency log verifier"
 authors = [
@@ -11,14 +11,15 @@ dependencies = [
     "requests (>=2.34.2,<3.0.0)",
     "cryptography (>=50.0.2,<51.0.0)"
 ]
-
+license = {text = "MIT"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License", 
+]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
-
-[tool.poetry]
-package-mode = false
 
 [dependency-groups]
 dev = [
@@ -54,3 +55,6 @@ omit = ["tests/*"]
 [tool.coverage.report]
 fail_under = 75
 show_missing = true
+
+[project.urls]
+Repository = "https://github.com/JeffreyRathgeber/sscs-assignment1"

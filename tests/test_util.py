@@ -2,7 +2,7 @@ import pytest
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import ec, rsa
 
-from util import UnsupportedKeyError, extract_public_key, verify_artifact_signature
+from jr5349_rekor_monitor.util import UnsupportedKeyError, extract_public_key, verify_artifact_signature
 
 PEM = serialization.Encoding.PEM
 SPKI = serialization.PublicFormat.SubjectPublicKeyInfo
