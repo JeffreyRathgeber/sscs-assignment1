@@ -1,6 +1,6 @@
 [project]
 name = "jr5349-rekor-monitor"
-version = "0.1.0"
+version = "0.1.1"
 description = "Rekor transparency log verifier"
 authors = [
     {name = "Jeffrey Rathgeber",email = "jr5349@nyu.edu"}
