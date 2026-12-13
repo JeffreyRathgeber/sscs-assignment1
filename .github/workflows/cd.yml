@@ -33,7 +33,10 @@ jobs:
         run: poetry build
 
       - name: Generate SBOM (cyclonedx-py)
-        run: poetry run cyclonedx-py poetry --only main --of JSON -o sbom.cdx.json
+        run: |
+          python -m venv sbom-env
+          sbom-env/bin/pip install dist/*.whl
+          poetry run cyclonedx-py environment --pyproject pyproject.toml --of JSON -o sbom.cdx.json sbom-env
 
       - name: Attest SBOM
         uses: actions/attest-sbom@v2
