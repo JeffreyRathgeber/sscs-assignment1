@@ -1,5 +1,9 @@
 # Rekor Monitor
 
+[![CI](https://github.com/JeffreyRathgeber/sscs-assignment1/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JeffreyRathgeber/sscs-assignment1/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/JeffreyRathgeber/sscs-assignment1/badge)](https://scorecard.dev/viewer/?uri=github.com/JeffreyRathgeber/sscs-assignment1)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18080/badge)](https://www.bestpractices.dev/projects/18080)
+
 A command-line verifier for the [Rekor](https://docs.sigstore.dev/logging/overview/) transparency log. It can fetch the latest checkpoint, check that a log entry is included in the log, and check that two checkpoints are consistent.
 
 ## Installation
